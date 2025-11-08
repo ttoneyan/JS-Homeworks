@@ -1,0 +1,11 @@
+input{
+    width: 80px;
+    margin-right: 10px;
+}
+button{
+    margin:5px;
+}
+
+#error{
+    color:red
+}
